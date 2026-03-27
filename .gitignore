@@ -1,0 +1,75 @@
+# ----------------------
+# General
+# ----------------------
+.DS_Store
+Thumbs.db
+*.log
+*.env
+.env.*
+*.local
+
+# ----------------------
+# Frontend (React + Vite)
+# ----------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ----------------------
+# Backend (Node.js)
+# ----------------------
+backend/node_modules/
+backend/dist/
+backend/build/
+
+# ----------------------
+# Python (detection-service)
+# ----------------------
+detection-service/__pycache__/
+detection-service/*.pyc
+detection-service/*.pyo
+detection-service/*.pyd
+
+# Virtual environment
+detection-service/venv/
+detection-service/.venv/
+
+# Database files
+detection-service/*.db
+detection-service/*.sqlite3
+
+# ----------------------
+# AI / CV Models & Outputs
+# ----------------------
+*.pt
+*.onnx
+*.h5
+*.ckpt
+
+detection-service/runs/
+detection-service/outputs/
+detection-service/uploads/
+detection-service/temp/
+
+# ----------------------
+# IDE / Editor
+# ----------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------
+# Testing / Cache
+# ----------------------
+coverage/
+htmlcov/
+.pytest_cache/
+.cache/
+
+# ----------------------
+# OS / Archives
+# ----------------------
+*.zip
+*.tar
+*.gz
